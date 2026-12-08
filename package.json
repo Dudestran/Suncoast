@@ -1,0 +1,1 @@
+{"name":"suncoast","private":true,"engines":{"node":">=20.10"},"scripts":{"setup":"npm install --prefix server && npm install --include=dev --prefix client","build":"npm run setup && npm run build --prefix client","start":"npm start --prefix server","test":"npm test --prefix server"}}
