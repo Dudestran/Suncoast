@@ -1,7 +1,7 @@
-- Live URL: [add]
-- Repository: [add]
-- Time spent: [add]
-- What I personally built: [add, truthfully]
+- Live URL: https://suncoast-solar.onrender.com
+- Repository: https://github.com/Dudestran/Suncoast
+- Time spent: 5 hours
+- What I personally built: UI, backend, fixes
 - AI tools and services: Claude, React, Vite, Express, MongoDB. Add hosting. Images from suncoastenergy.in.
 - Priority before launch: alert staff by email when an enquiry is saved, so follow-up is quick.
 - Unfinished: deployment, delivery screenshot, staff alerts, privacy notice.
