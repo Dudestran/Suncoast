@@ -1,7 +1,7 @@
 - Live URL: https://suncoast-solar.onrender.com
 - Repository: https://github.com/Dudestran/Suncoast
 - Time spent: 5 hours
-- What I personally built: UI, backend, fixes
+- What I personally built: I took inspiration from the original website and built a Solar panel installation website, I worked on its UI, backend, database connectivity. I used various libraries such as lucide react, react router dom. I have mainly utilised MERN stack for this project.
 - AI tools and services: Claude, React, Vite, Express, MongoDB. Add hosting. Images from suncoastenergy.in.
 - Priority before launch: alert staff by email when an enquiry is saved, so follow-up is quick.
 - Unfinished: deployment, delivery screenshot, staff alerts, privacy notice.
